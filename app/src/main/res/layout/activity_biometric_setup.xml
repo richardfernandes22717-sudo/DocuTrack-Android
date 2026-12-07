@@ -1,0 +1,145 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/dt_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="26dp">
+
+        <!-- Biometric icon -->
+        <TextView
+            android:layout_width="112dp"
+            android:layout_height="112dp"
+            android:layout_marginTop="42dp"
+            android:background="@drawable/bg_dt_logo_tile"
+            android:gravity="center"
+            android:text="â—Ž"
+            android:textColor="@color/dt_primary"
+            android:textSize="76sp" />
+
+        <!-- Section label -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="28dp"
+            android:letterSpacing="0.15"
+            android:text="DEVICE SECURITY"
+            android:textColor="@color/dt_primary"
+            android:textSize="12sp"
+            android:textStyle="bold" />
+
+        <!-- Heading -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="15dp"
+            android:gravity="center"
+            android:text="Your documents.\nYour fingerprint."
+            android:textColor="@color/dt_text_primary"
+            android:textSize="29sp"
+            android:textStyle="bold"
+            android:lineSpacingExtra="3dp" />
+
+        <!-- Description -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="14dp"
+            android:gravity="center"
+            android:lineSpacingExtra="5dp"
+            android:text="Use your device's biometric authentication for a faster and more convenient way to access DocuTrack."
+            android:textColor="@color/dt_text_secondary"
+            android:textSize="15sp" />
+
+        <!-- Benefits card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:background="@drawable/bg_dt_collection"
+            android:orientation="vertical"
+            android:padding="21dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="WHY ENABLE BIOMETRICS?"
+                android:textColor="@color/dt_text_primary"
+                android:textSize="12sp"
+                android:textStyle="bold"
+                android:letterSpacing="0.08" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="20dp"
+                android:text="âœ“   Quick and convenient access"
+                android:textColor="@color/dt_text_secondary"
+                android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="âœ“   Authentication handled by Android"
+                android:textColor="@color/dt_text_secondary"
+                android:textSize="14sp" />
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="16dp"
+                android:text="âœ“   PIN available as a backup"
+                android:textColor="@color/dt_text_secondary"
+                android:textSize="14sp" />
+
+        </LinearLayout>
+
+        <!-- Enable button -->
+        <Button
+            android:id="@+id/btnEnableFingerprint"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:layout_marginTop="30dp"
+            android:backgroundTint="#193B68"
+            android:text="Enable Fingerprint"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold" />
+
+        <!-- Skip / PIN fallback button -->
+        <Button
+            android:id="@+id/btnSkipFingerprint"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:layout_marginTop="12dp"
+            android:backgroundTint="#E5EDFF"
+            android:text="Skip for Now"
+            android:textAllCaps="false"
+            android:textColor="@color/dt_text_primary"
+            android:textSize="15sp" />
+
+        <!-- Privacy note -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="23dp"
+            android:layout_marginBottom="25dp"
+            android:gravity="center"
+            android:lineSpacingExtra="4dp"
+            android:text="Your biometric data is managed by Android. DocuTrack does not receive or store your fingerprint."
+            android:textColor="@color/dt_text_secondary"
+            android:textSize="12sp" />
+
+    </LinearLayout>
+
+</ScrollView>
+

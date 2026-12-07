@@ -1,0 +1,201 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/dt_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="DOCUMENT MANAGER"
+            android:textColor="@color/dt_primary"
+            android:textSize="12sp"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Document Details"
+            android:textColor="@color/dt_text_primary"
+            android:textSize="27sp"
+            android:textStyle="bold"
+            android:layout_marginTop="10dp"/>
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:background="@color/dt_surface"
+            android:padding="20dp"
+            android:layout_marginTop="25dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="DOCUMENT NAME"
+                android:textColor="@color/dt_text_secondary"
+                android:textSize="11sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/tvDetailTitle"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Document Name"
+                android:textColor="@color/dt_text_primary"
+                android:textSize="23sp"
+                android:textStyle="bold"
+                android:layout_marginTop="8dp"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="1dp"
+                android:background="@color/dt_surface_elevated"
+                android:layout_marginTop="20dp"
+                android:layout_marginBottom="15dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="CATEGORY"
+                android:textColor="@color/dt_text_secondary"
+                android:textSize="11sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:id="@+id/tvDetailCategory"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Category"
+                android:textColor="@color/dt_text_primary"
+                android:textSize="16sp"
+                android:layout_marginTop="5dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="DOCUMENT NUMBER"
+                android:textColor="@color/dt_text_secondary"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:layout_marginTop="22dp"/>
+
+            <TextView
+                android:id="@+id/tvDetailNumber"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Not provided"
+                android:textColor="@color/dt_text_primary"
+                android:textSize="16sp"
+                android:layout_marginTop="5dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ISSUE DATE"
+                android:textColor="@color/dt_text_secondary"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:layout_marginTop="22dp"/>
+
+            <TextView
+                android:id="@+id/tvDetailIssueDate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Not provided"
+                android:textColor="@color/dt_text_primary"
+                android:textSize="16sp"
+                android:layout_marginTop="5dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="EXPIRY DATE"
+                android:textColor="@color/dt_text_secondary"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:layout_marginTop="22dp"/>
+
+            <TextView
+                android:id="@+id/tvDetailExpiryDate"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="Not provided"
+                android:textColor="@color/dt_primary"
+                android:textSize="16sp"
+                android:textStyle="bold"
+                android:layout_marginTop="5dp"/>
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ATTACHMENT"
+                android:textColor="@color/dt_text_secondary"
+                android:textSize="11sp"
+                android:textStyle="bold"
+                android:layout_marginTop="22dp"/>
+
+            <TextView
+                android:id="@+id/tvDetailAttachment"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:text="No attachment"
+                android:textColor="@color/dt_text_primary"
+                android:textSize="14sp"
+                android:layout_marginTop="5dp"/>
+
+            <Button
+                android:id="@+id/btnAttachDocument"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:text="Attach Document"
+                android:textAllCaps="false"
+                android:backgroundTint="#477DE0"
+                android:layout_marginTop="12dp"/>
+
+            <Button
+                android:id="@+id/btnOpenDocument"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:text="View Attachment"
+                android:textAllCaps="false"
+                android:backgroundTint="#193B68"
+                android:layout_marginTop="8dp"
+                android:visibility="gone"/>
+
+
+            <Button
+                android:id="@+id/btnEditDocument"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:text="Edit Document"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:backgroundTint="#193B68"
+                android:layout_marginTop="22dp"/>
+
+            <Button
+                android:id="@+id/btnDeleteDocument"
+                android:layout_width="match_parent"
+                android:layout_height="55dp"
+                android:text="Delete Document"
+                android:textColor="#FFFFFF"
+                android:textStyle="bold"
+                android:backgroundTint="#D9534F"
+                android:layout_marginTop="12dp"
+                android:layout_marginBottom="25dp"/>
+
+        </LinearLayout>
+
+    </LinearLayout>
+</ScrollView>
+

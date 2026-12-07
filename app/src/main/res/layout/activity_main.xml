@@ -1,0 +1,327 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/dt_background">
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true"
+        android:clipToPadding="false">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:paddingStart="20dp"
+            android:paddingEnd="20dp"
+            android:paddingTop="24dp"
+            android:paddingBottom="24dp">
+
+            <!-- Brand header -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <LinearLayout
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:orientation="vertical">
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="YOUR PERSONAL SPACE"
+                        android:textColor="@color/dt_primary"
+                        android:textSize="10sp"
+                        android:textStyle="bold"
+                        android:letterSpacing="0.14"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="7dp"
+                        android:text="My DocuTrack"
+                        android:textColor="@color/dt_text_primary"
+                        android:textSize="27sp"
+                        android:textStyle="bold"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:layout_marginTop="5dp"
+                        android:text="Everything important, in one place."
+                        android:textColor="@color/dt_text_secondary"
+                        android:textSize="13sp"/>
+
+                </LinearLayout>
+
+                <TextView
+                    android:layout_width="52dp"
+                    android:layout_height="52dp"
+                    android:background="@drawable/bg_dt_logo_tile"
+                    android:gravity="center"
+                    android:text="DT"
+                    android:textColor="@color/dt_primary"
+                    android:textSize="19sp"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.04"/>
+
+            </LinearLayout>
+
+            <!-- Collection overview -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="28dp"
+                android:background="@drawable/bg_dt_collection"
+                android:orientation="vertical"
+                android:padding="22dp">
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:gravity="center_vertical"
+                    android:orientation="horizontal">
+
+                    <TextView
+                        android:layout_width="0dp"
+                        android:layout_height="wrap_content"
+                        android:layout_weight="1"
+                        android:text="DOCUMENT COLLECTION"
+                        android:textColor="@color/dt_text_secondary"
+                        android:textSize="10sp"
+                        android:textStyle="bold"
+                        android:letterSpacing="0.12"/>
+
+                    <TextView
+                        android:layout_width="wrap_content"
+                        android:layout_height="wrap_content"
+                        android:text="PRIVATE LOCKER"
+                        android:textColor="@color/dt_primary"
+                        android:textSize="9sp"
+                        android:textStyle="bold"
+                        android:letterSpacing="0.06"/>
+
+                </LinearLayout>
+
+                <TextView
+                    android:id="@+id/tvDocumentCount"
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="15dp"
+                    android:text="0 Documents"
+                    android:textColor="@color/dt_text_primary"
+                    android:textSize="29sp"
+                    android:textStyle="bold"/>
+
+                <View
+                    android:layout_width="42dp"
+                    android:layout_height="2dp"
+                    android:layout_marginTop="15dp"
+                    android:background="@color/dt_primary"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:layout_marginTop="14dp"
+                    android:text="Your important records, organised and secure."
+                    android:textColor="@color/dt_text_secondary"
+                    android:textSize="12sp"/>
+
+            </LinearLayout>
+
+            <!-- Quick actions -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="30dp"
+                android:text="Quick actions"
+                android:textColor="@color/dt_text_primary"
+                android:textSize="19sp"
+                android:textStyle="bold"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btnAddDocument"
+                    android:layout_width="0dp"
+                    android:layout_height="54dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_dt_primary_button"
+                    android:backgroundTint="@null"
+                    android:text="+  Add Document"
+                    android:textAllCaps="false"
+                    android:textColor="@color/dt_on_primary"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    android:minHeight="0dp"
+                    android:padding="8dp"
+                    android:stateListAnimator="@null"/>
+
+                <Space
+                    android:layout_width="12dp"
+                    android:layout_height="1dp"/>
+
+                <Button
+                    android:id="@+id/btnAddWarranty"
+                    android:layout_width="0dp"
+                    android:layout_height="54dp"
+                    android:layout_weight="1"
+                    android:background="@drawable/bg_dt_secondary_button"
+                    android:backgroundTint="@null"
+                    android:text="+  Add Warranty"
+                    android:textAllCaps="false"
+                    android:textColor="@color/dt_text_primary"
+                    android:textSize="13sp"
+                    android:textStyle="bold"
+                    android:minHeight="0dp"
+                    android:padding="8dp"
+                    android:stateListAnimator="@null"/>
+
+            </LinearLayout>
+
+            <!-- Recent documents -->
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="31dp"
+                android:gravity="center_vertical"
+                android:orientation="horizontal">
+
+                <TextView
+                    android:layout_width="0dp"
+                    android:layout_height="wrap_content"
+                    android:layout_weight="1"
+                    android:text="Recent documents"
+                    android:textColor="@color/dt_text_primary"
+                    android:textSize="18sp"
+                    android:textStyle="bold"/>
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="MY LOCKER"
+                    android:textColor="@color/dt_primary"
+                    android:textSize="10sp"
+                    android:textStyle="bold"
+                    android:letterSpacing="0.08"/>
+
+            </LinearLayout>
+
+            <!-- Documents populated by Java -->
+            <LinearLayout
+                android:id="@+id/documentsContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:orientation="vertical"/>
+
+            <!-- Warranties -->
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="29dp"
+                android:text="My warranties"
+                android:textColor="@color/dt_text_primary"
+                android:textSize="18sp"
+                android:textStyle="bold"/>
+
+            <!-- Warranties populated by Java -->
+            <LinearLayout
+                android:id="@+id/warrantiesContainer"
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="14dp"
+                android:orientation="vertical"/>
+
+            <View
+                android:layout_width="match_parent"
+                android:layout_height="12dp"/>
+
+        </LinearLayout>
+    </ScrollView>
+
+    <!-- Bottom navigation -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="68dp"
+        android:background="@drawable/bg_dt_bottom_nav"
+        android:elevation="8dp"
+        android:gravity="center"
+        android:orientation="horizontal"
+        android:paddingTop="4dp"
+        android:paddingBottom="4dp">
+
+        <TextView
+            android:id="@+id/navHome"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Home"
+            android:textColor="@color/dt_primary"
+            android:textSize="12sp"
+            android:textStyle="bold"
+        />
+
+        <TextView
+            android:id="@+id/navDocuments"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Documents"
+            android:textColor="@color/dt_text_secondary"
+            android:textSize="12sp"
+            android:drawableTop="@drawable/ic_nav_documents"
+            android:drawableTint="@color/dt_text_secondary"
+            android:drawablePadding="4dp"
+        />
+
+        <TextView
+            android:id="@+id/navWarranties"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Warranties"
+            android:textColor="@color/dt_text_secondary"
+            android:textSize="12sp"
+            android:drawableTop="@drawable/ic_nav_warranties"
+            android:drawableTint="@color/dt_text_secondary"
+            android:drawablePadding="4dp"
+        />
+
+        <TextView
+            android:id="@+id/navProfile"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Profile"
+            android:textColor="@color/dt_text_secondary"
+            android:textSize="12sp"
+            android:drawableTop="@drawable/ic_nav_profile"
+            android:drawableTint="@color/dt_text_secondary"
+            android:drawablePadding="4dp"
+        />
+
+    </LinearLayout>
+
+</LinearLayout>
+
+
+
+

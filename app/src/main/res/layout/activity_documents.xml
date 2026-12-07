@@ -1,0 +1,121 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/dt_background">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp"
+        android:background="@color/dt_surface">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="My Documents"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:textColor="@color/dt_text_primary"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="All your important documents in one place"
+            android:textSize="13sp"
+            android:textColor="@color/dt_text_secondary"
+            android:layout_marginTop="5dp"/>
+
+    </LinearLayout>
+
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:id="@+id/allDocumentsContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"/>
+
+    </ScrollView>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="64dp"
+        android:orientation="horizontal"
+        android:background="@color/dt_surface"
+        android:elevation="8dp"
+        android:gravity="center">
+
+        <TextView
+            android:id="@+id/navHome"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Home"
+            android:textColor="@color/dt_text_secondary"
+            android:textSize="12sp"
+            android:clickable="true"
+            android:focusable="true"
+        />
+
+        <TextView
+            android:id="@+id/navDocuments"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Documents"
+            android:textColor="@color/dt_primary"
+            android:textStyle="bold"
+            android:textSize="12sp"
+            android:clickable="true"
+            android:focusable="true"
+            android:drawableTop="@drawable/ic_nav_documents"
+            android:drawableTint="@color/dt_primary"
+            android:drawablePadding="4dp"
+        />
+
+        <TextView
+            android:id="@+id/navWarranties"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Warranties"
+            android:textColor="@color/dt_text_secondary"
+            android:textSize="12sp"
+            android:clickable="true"
+            android:focusable="true"
+            android:drawableTop="@drawable/ic_nav_warranties"
+            android:drawableTint="@color/dt_text_secondary"
+            android:drawablePadding="4dp"
+        />
+
+        <TextView
+            android:id="@+id/navProfile"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Profile"
+            android:textColor="@color/dt_text_secondary"
+            android:textSize="12sp"
+            android:clickable="true"
+            android:focusable="true"
+            android:drawableTop="@drawable/ic_nav_profile"
+            android:drawableTint="@color/dt_text_secondary"
+            android:drawablePadding="4dp"
+        />
+
+    </LinearLayout>
+
+</LinearLayout>

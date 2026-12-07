@@ -1,0 +1,179 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/dt_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:gravity="center_horizontal"
+        android:padding="24dp">
+
+        <!-- Security Icon -->
+        <TextView
+            android:layout_width="86dp"
+            android:layout_height="86dp"
+            android:layout_marginTop="38dp"
+            android:background="@drawable/bg_dt_logo_tile"
+            android:gravity="center"
+            android:text="ðŸ”"
+            android:textSize="40sp"/>
+
+        <!-- Brand -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="25dp"
+            android:letterSpacing="0.12"
+            android:text="DOCUTRACK SECURITY"
+            android:textColor="@color/dt_primary"
+            android:textSize="12sp"
+            android:textStyle="bold"/>
+
+        <!-- Dynamic Title -->
+        <TextView
+            android:id="@+id/tvPinTitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="17dp"
+            android:gravity="center"
+            android:text="Create your PIN"
+            android:textColor="@color/dt_text_primary"
+            android:textSize="28sp"
+            android:textStyle="bold"/>
+
+        <!-- Dynamic Subtitle -->
+        <TextView
+            android:id="@+id/tvPinSubtitle"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="10dp"
+            android:gravity="center"
+            android:lineSpacingExtra="5dp"
+            android:text="Create a secure 6-digit PIN to protect your personal documents."
+            android:textColor="@color/dt_text_secondary"
+            android:textSize="14sp"/>
+
+        <!-- PIN Form Card -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="32dp"
+            android:background="@drawable/bg_dt_collection"
+            android:elevation="3dp"
+            android:orientation="vertical"
+            android:padding="22dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="SECURITY PIN"
+                android:textColor="@color/dt_text_primary"
+                android:textSize="12sp"
+                android:textStyle="bold"/>
+
+            <!-- Enter PIN -->
+            <EditText
+                android:id="@+id/etPin"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:layout_marginTop="12dp"
+                android:backgroundTint="#477DE0"
+                android:gravity="center"
+                android:hint="Enter 6-digit PIN"
+                android:inputType="numberPassword"
+                android:letterSpacing="0.25"
+                android:maxLength="6"
+                android:singleLine="true"
+                android:textColor="@color/dt_text_primary"
+                android:textSize="21sp"/>
+
+            <!-- Confirm PIN Label -->
+            <TextView
+                android:id="@+id/tvConfirmPinLabel"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="24dp"
+                android:text="CONFIRM PIN"
+                android:textColor="@color/dt_text_primary"
+                android:textSize="12sp"
+                android:textStyle="bold"/>
+
+            <!-- Confirm PIN -->
+            <EditText
+                android:id="@+id/etConfirmPin"
+                android:layout_width="match_parent"
+                android:layout_height="60dp"
+                android:layout_marginTop="10dp"
+                android:backgroundTint="#477DE0"
+                android:gravity="center"
+                android:hint="Re-enter 6-digit PIN"
+                android:inputType="numberPassword"
+                android:letterSpacing="0.25"
+                android:maxLength="6"
+                android:singleLine="true"
+                android:textColor="@color/dt_text_primary"
+                android:textSize="21sp"/>
+
+        </LinearLayout>
+
+        <!-- Security Reminder -->
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:background="@color/dt_surface_elevated"
+            android:orientation="vertical"
+            android:padding="15dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="ðŸ›¡ï¸  Keep your PIN private"
+                android:textColor="@color/dt_text_primary"
+                android:textSize="14sp"
+                android:textStyle="bold"/>
+
+            <TextView
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:layout_marginTop="6dp"
+                android:lineSpacingExtra="3dp"
+                android:text="Your PIN protects access to DocuTrack. Never share it with anyone."
+                android:textColor="@color/dt_text_secondary"
+                android:textSize="12sp"/>
+
+        </LinearLayout>
+
+        <!-- Main Action -->
+        <Button
+            android:id="@+id/btnCreatePin"
+            android:layout_width="match_parent"
+            android:layout_height="56dp"
+            android:layout_marginTop="25dp"
+            android:backgroundTint="#193B68"
+            android:text="Create Secure PIN"
+            android:textAllCaps="false"
+            android:textColor="#FFFFFF"
+            android:textSize="16sp"
+            android:textStyle="bold"/>
+
+        <!-- Footer -->
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="20dp"
+            android:layout_marginBottom="25dp"
+            android:gravity="center"
+            android:text="DocuTrack  â€¢  Personal Document Security"
+            android:textColor="@color/dt_text_secondary"
+            android:textSize="12sp"/>
+
+    </LinearLayout>
+
+</ScrollView>
+

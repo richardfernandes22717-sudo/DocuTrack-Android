@@ -1,0 +1,24 @@
+<resources>
+    <style name="Base.Theme.DocuTrack"
+        parent="Theme.Material3.DayNight.NoActionBar">
+
+        <item name="colorPrimary">@color/dt_primary</item>
+        <item name="colorOnPrimary">@color/dt_on_primary</item>
+        <item name="colorSecondary">@color/dt_primary</item>
+        <item name="colorOnSecondary">@color/dt_on_primary</item>
+
+        <item name="colorSurface">@color/dt_surface</item>
+        <item name="colorOnSurface">@color/dt_text_primary</item>
+        <item name="colorSurfaceVariant">@color/dt_surface_elevated</item>
+        <item name="colorOnSurfaceVariant">@color/dt_text_secondary</item>
+
+        <item name="android:colorBackground">@color/dt_background</item>
+        <item name="android:windowBackground">@color/dt_background</item>
+        <item name="android:statusBarColor">@color/dt_background</item>
+        <item name="android:navigationBarColor">@color/dt_background</item>
+        <item name="android:windowLightStatusBar">false</item>
+        <item name="android:fontFamily">sans</item>
+    </style>
+
+    <style name="Theme.DocuTrack" parent="Base.Theme.DocuTrack" />
+</resources>

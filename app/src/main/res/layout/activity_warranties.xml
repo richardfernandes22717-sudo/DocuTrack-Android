@@ -1,0 +1,145 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="@color/dt_background">
+
+    <!-- Header -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp"
+        android:background="@color/dt_surface">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="My Warranties"
+            android:textSize="25sp"
+            android:textStyle="bold"
+            android:textColor="@color/dt_text_primary"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Keep track of your product protection"
+            android:textSize="13sp"
+            android:textColor="@color/dt_text_secondary"
+            android:layout_marginTop="5dp"/>
+
+        <Button
+            android:id="@+id/btnAddWarrantyPage"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:layout_marginTop="16dp"
+            android:text="+ Add Warranty"
+            android:textAllCaps="false"
+            android:background="@drawable/bg_dt_primary_button"
+            android:backgroundTint="@null"
+            android:textColor="@color/dt_on_primary"/>
+
+    </LinearLayout>
+
+    <!-- Warranty count -->
+    <TextView
+        android:id="@+id/tvWarrantyCount"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="0 Warranties"
+        android:textColor="@color/dt_text_primary"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:layout_marginStart="20dp"
+        android:layout_marginTop="18dp"/>
+
+    <!-- Warranty list -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:fillViewport="true">
+
+        <LinearLayout
+            android:id="@+id/allWarrantiesContainer"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="18dp"/>
+
+    </ScrollView>
+
+    <!-- Bottom Navigation -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="65dp"
+        android:orientation="horizontal"
+        android:background="@color/dt_surface"
+        android:elevation="8dp"
+        android:gravity="center">
+
+        <TextView
+            android:id="@+id/navHome"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Home"
+            android:textColor="@color/dt_text_secondary"
+            android:textSize="12sp"
+        />
+
+        <TextView
+            android:id="@+id/navDocuments"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Documents"
+            android:textColor="@color/dt_text_secondary"
+            android:textSize="12sp"
+            android:drawableTop="@drawable/ic_nav_documents"
+            android:drawableTint="@color/dt_text_secondary"
+            android:drawablePadding="4dp"
+        />
+
+        <TextView
+            android:id="@+id/navWarranties"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Warranties"
+            android:textColor="@color/dt_primary"
+            android:textStyle="bold"
+            android:textSize="12sp"
+            android:drawableTop="@drawable/ic_nav_warranties"
+            android:drawableTint="@color/dt_primary"
+            android:drawablePadding="4dp"
+        />
+
+        <TextView
+            android:id="@+id/navProfile"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:gravity="center"
+            android:text="Profile"
+            android:textColor="@color/dt_text_secondary"
+            android:textSize="12sp"
+            android:drawableTop="@drawable/ic_nav_profile"
+            android:drawableTint="@color/dt_text_secondary"
+            android:drawablePadding="4dp"
+        />
+
+    </LinearLayout>
+
+</LinearLayout>
+
+
+
+
+
+

@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <!-- DocuTrack Slate Palette -->
+    <color name="dt_background">#121B24</color>
+    <color name="dt_surface">#1C2935</color>
+    <color name="dt_surface_elevated">#263746</color>
+
+    <!-- Champagne Gold -->
+    <color name="dt_primary">#C6A66B</color>
+    <color name="dt_primary_dark">#A88950</color>
+    <color name="dt_on_primary">#121B24</color>
+
+    <!-- Text -->
+    <color name="dt_text_primary">#F1F3F4</color>
+    <color name="dt_text_secondary">#A5B1BC</color>
+
+    <!-- Supporting Colours -->
+    <color name="dt_border">#354452</color>
+    <color name="dt_success">#70B58A</color>
+    <color name="dt_warning">#D6A85F</color>
+    <color name="dt_error">#D97878</color>
+
+    <!-- System -->
+    <color name="white">#FFFFFF</color>
+    <color name="black">#000000</color>
+
+</resources>

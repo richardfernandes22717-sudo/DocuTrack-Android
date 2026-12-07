@@ -1,0 +1,172 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<ScrollView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:background="@color/dt_background"
+    android:fillViewport="true">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="22dp">
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="DOCUMENT MANAGER"
+            android:textColor="@color/dt_primary"
+            android:textStyle="bold"
+            android:textSize="12sp"
+            android:layout_marginTop="20dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Add a document"
+            android:textColor="@color/dt_text_primary"
+            android:textSize="28sp"
+            android:textStyle="bold"
+            android:layout_marginTop="12dp"/>
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Keep your important documents organised and accessible."
+            android:textColor="@color/dt_text_secondary"
+            android:textSize="14sp"
+            android:layout_marginTop="6dp"/>
+
+        <!-- Document name -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Document name *"
+            android:textColor="@color/dt_text_primary"
+            android:textStyle="bold"
+            android:layout_marginTop="30dp"/>
+
+        <EditText
+            android:id="@+id/etTitle"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="e.g. Aadhaar Card"
+            android:singleLine="true"
+            android:inputType="textCapSentences"
+            android:padding="12dp"
+            android:backgroundTint="#477DE0"/>
+
+        <!-- Category -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Category"
+            android:textColor="@color/dt_text_primary"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp"/>
+
+        <Spinner
+            android:id="@+id/spCategory"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:backgroundTint="#477DE0"/>
+
+        <!-- Number -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Document number (optional)"
+            android:textColor="@color/dt_text_primary"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp"/>
+
+        <EditText
+            android:id="@+id/etNumber"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Enter document number"
+            android:singleLine="true"
+            android:inputType="text"
+            android:padding="12dp"
+            android:backgroundTint="#477DE0"/>
+
+        <!-- Dates -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Issue date"
+            android:textColor="@color/dt_text_primary"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp"/>
+
+        <EditText
+            android:id="@+id/etIssueDate"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Select issue date"
+            android:focusable="false"
+            android:clickable="true"
+            android:padding="12dp"
+            android:backgroundTint="#477DE0"/>
+
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Expiry date"
+            android:textColor="@color/dt_text_primary"
+            android:textStyle="bold"
+            android:layout_marginTop="20dp"/>
+
+        <EditText
+            android:id="@+id/etExpiryDate"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:hint="Select expiry date"
+            android:focusable="false"
+            android:clickable="true"
+            android:padding="12dp"
+            android:backgroundTint="#477DE0"/>
+
+        <!-- Attachment -->
+        <TextView
+            android:layout_width="wrap_content"
+            android:layout_height="wrap_content"
+            android:text="Document attachment"
+            android:textColor="@color/dt_text_primary"
+            android:textStyle="bold"
+            android:layout_marginTop="24dp"/>
+
+        <Button
+            android:id="@+id/btnChooseFile"
+            android:layout_width="match_parent"
+            android:layout_height="55dp"
+            android:text="Choose PDF or Image"
+            android:textColor="@color/dt_text_primary"
+            android:backgroundTint="#DCE8FA"/>
+
+        <TextView
+            android:id="@+id/tvFileName"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="No attachment selected"
+            android:textColor="@color/dt_text_secondary"
+            android:textSize="12sp"
+            android:layout_marginTop="8dp"/>
+
+        <!-- Save -->
+        <Button
+            android:id="@+id/btnSaveDocument"
+            android:layout_width="match_parent"
+            android:layout_height="58dp"
+            android:text="Save Document"
+            android:textColor="#FFFFFF"
+            android:textStyle="bold"
+            android:textSize="16sp"
+            android:backgroundTint="#193B68"
+            android:layout_marginTop="32dp"
+            android:layout_marginBottom="25dp"/>
+
+    </LinearLayout>
+</ScrollView>
+

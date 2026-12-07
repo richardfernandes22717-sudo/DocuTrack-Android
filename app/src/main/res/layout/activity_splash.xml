@@ -1,0 +1,71 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    android:id="@+id/splashRoot"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:gravity="center"
+    android:background="@drawable/bg_splash"
+    android:padding="28dp">
+
+    <!-- App Logo -->
+    <FrameLayout
+        android:layout_width="108dp"
+        android:layout_height="108dp"
+        android:background="@drawable/bg_logo"
+        android:foregroundGravity="center">
+
+        <TextView
+            android:layout_width="match_parent"
+            android:layout_height="match_parent"
+            android:gravity="center"
+            android:text="â–¤"
+            android:textColor="@color/dt_text_primary"
+            android:textSize="60sp"
+            android:fontFamily="sans"
+            android:textStyle="bold" />
+
+    </FrameLayout>
+
+    <!-- App Name -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="27dp"
+        android:text="DocuTrack"
+        android:textColor="#FFFFFF"
+        android:textSize="36sp"
+        android:textStyle="bold"
+        android:letterSpacing="0.02" />
+
+    <!-- Tagline -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="10dp"
+        android:gravity="center"
+        android:text="Your documents. Your peace of mind."
+        android:textColor="#D6E4F7"
+        android:textSize="14sp" />
+
+    <!-- Loading Indicator -->
+    <ProgressBar
+        android:layout_width="34dp"
+        android:layout_height="34dp"
+        android:layout_marginTop="58dp"
+        android:indeterminate="true"
+        android:indeterminateTint="#FFFFFF" />
+
+    <!-- Footer -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="22dp"
+        android:text="PERSONAL DOCUMENT MANAGER"
+        android:textColor="#D6E4F7"
+        android:textSize="10sp"
+        android:letterSpacing="0.16" />
+
+</LinearLayout>
+
